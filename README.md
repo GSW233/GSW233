@@ -1,16 +1,19 @@
-## Hi there 👋
+# 苏打粉颗粒
 
-<!--
-**GSW233/GSW233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+艺术与科技大二，数字媒介与空间方向。喜欢观察人，也喜欢把观察做成能看、能点的东西。
 
-Here are some ideas to get you started:
+quiet outside, rich inside.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 作品
+
+- [辛追夫人的家宴](https://gsw233.github.io/xin-zhui-fu-ren-de-jia-yan/) — 一顿饭看懂汉代贵族生活。马王堆遣册数据可视化：左文右图滚动叙事，菜品径向编码（角度=烹饪方式，距离=食材丰富度，大小=重要性，颜色=荤素）。
+
+## 在学
+
+- 信息可视化与交互叙事
+- AI 工具与 Skill：把重复交代的事做成自己的技能
+- 英语：每天 10 个单词，目标四级
+
+## 兴趣
+
+篮球（库里球迷）、健身、唱歌、读书。
